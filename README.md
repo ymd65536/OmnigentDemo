@@ -42,6 +42,21 @@ Linuxではbubblewrap（bwrap）でエージェントを隔離するので、先
 sudo apt-get update && sudo apt-get install -y bubblewrap
 ```
 
+## uvをセットアップ
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+インストール後は現在のシェルで次のコマンドを実行します。
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+uv --version
+```
+
+## omnigentのセットアップ
+
 ```bash
 uv tool install --python 3.12 omnigent
 ```
