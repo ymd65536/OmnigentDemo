@@ -57,12 +57,24 @@ uv --version
 
 ## omnigentのセットアップ
 
+omnigentをセットアップします。Python 3.12、uvは0.14.0です。
+
 ```bash
 uv tool install --python 3.12 omnigent
 ```
 
+次にomnigentを設定します。
+
 ```bash
 omnigent setup
+```
+
+外部ツールを設定します。ここではCopilotを例にしています。
+
+```bash
+# Copilot                 ✓ GitHub token
+#     ❯  Install it now (uv tool install --force 'omnigent[copilot]')
+#     ❯  Use GitHub Copilot instead
 ```
 
 【Codespacesでbwrapが動いたか。動かなかった場合はどうしたか】
