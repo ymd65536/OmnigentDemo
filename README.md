@@ -29,11 +29,24 @@ Omnigentは、既存のコーディングエージェントを束ねて操作す
 
 ## 検証環境を用意する
 
-GitHub Codespacesで試します。Linuxではbubblewrap（bwrap）でエージェントを隔離するので、先に入れておきます。
+GitHub Codespacesで試します。
+
+```bash
+uname -a
+# Linux codespaces-dcf1bd 6.8.0-1073-azure #82~22.04.1-Ubuntu SMP Tue Oct 27 22:13:07 UTC 2026 x86_64 GNU/Linux
+```
+
+Linuxではbubblewrap（bwrap）でエージェントを隔離するので、先に入れておきます。
 
 ```bash
 sudo apt-get update && sudo apt-get install -y bubblewrap
+```
+
+```bash
 uv tool install --python 3.12 omnigent
+```
+
+```bash
 omnigent setup
 ```
 

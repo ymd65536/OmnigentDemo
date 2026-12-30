@@ -12,5 +12,5 @@
       "moby": false
     }
   },
-  "postCreateCommand": "grep -qxF 'export PS1=\"$ \"' ~/.bashrc || echo 'export PS1=\"$ \"' >> ~/.bashrc;"
+  "postCreateCommand": "python -m pip install --no-cache-dir \"uv==0.5.24\" && { grep -qxF 'export PS1=\"$ \"' ~/.bashrc || echo 'export PS1=\"$ \"' >> ~/.bashrc; } && uv sync --no-install-project"
 }
